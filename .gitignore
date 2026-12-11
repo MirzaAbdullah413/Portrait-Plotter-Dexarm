@@ -1,0 +1,36 @@
+# Bytecode & Python environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+
+# Packaging / build outputs (~1.1 GB PyInstaller dist)
+build/
+dist/
+
+# Logs & temporary artifacts
+*.log
+timings_*.json
+z_test.gcode
+
+# Large model weights (>100 MB GitHub file limit; download separately — see README.md)
+Models/*.pth
+Models/*.onnx
+Models/*.pt
+
+# External nested simulator URDF clone (optional, kept locally)
+URDF-of-DexArm/
+
+# Local working datasets, heavy videos, and generated G-code / intermediate outputs
+Dataset/*
+!Dataset/photo10.jpg
+
+# IDE / OS metadata
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
