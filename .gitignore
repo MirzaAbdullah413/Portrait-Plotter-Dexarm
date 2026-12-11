@@ -27,7 +27,7 @@ URDF-of-DexArm/
 
 # Local working datasets, heavy videos, and generated G-code / intermediate outputs
 Dataset/*
-!Dataset/photo10.jpg
+!Dataset/Child_image_test.jpg
 
 # IDE / OS metadata
 .vscode/
