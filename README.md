@@ -108,3 +108,9 @@ pip install pyinstaller
 pyinstaller SketchDrawingGUI.spec
 ```
 The compiled app is written to `dist/SketchDrawingGUI/SketchDrawingGUI.exe` (ignored by Git).
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
