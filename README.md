@@ -1,6 +1,6 @@
-# Rotrics DexArm Portrait Sketch Studio
+# Portrait Plotter
 
-An end-to-end AI portrait-to-pen-plotter desktop application (**PIEAS CV LAB**) that turns any portrait photo into smooth, hardware-ready vector strokes and G-code for the **Rotrics DexArm**.
+**Portrait Plotter** is an end-to-end AI portrait-to-pen-plotter desktop application (**PIEAS CV LAB**) that turns any portrait photo into smooth, hardware-ready vector strokes and G-code for the **Rotrics DexArm**.
 
 ![Dark Theme UI](docs/gui_dark.png)
 
