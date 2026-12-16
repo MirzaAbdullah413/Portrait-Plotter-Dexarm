@@ -115,7 +115,7 @@ class SketchDrawingGUI:
         self.font_family = T.resolve_font_family(root)
         self.fonts = T.get_fonts(self.font_family)
 
-        self.root.title("Portrait Plotter")
+        self.root.title("Sketch Master")
         self.root.geometry(T.WINDOW_DEFAULT_GEOMETRY)
         self.root.minsize(T.WINDOW_MIN_WIDTH, T.WINDOW_MIN_HEIGHT)
         self.root.configure(bg=self.pal.app_bg)
@@ -597,7 +597,7 @@ class SketchDrawingGUI:
         self.brand_text_frame.pack(side=tk.LEFT, fill=tk.X, expand=True, padx=(8, 0))
         self.brand_title_lbl = tk.Label(
             self.brand_text_frame,
-            text="Portrait",
+            text="Sketch",
             bg=p.sidebar_bg,
             fg=p.text_primary,
             font=self.fonts["sidebar_brand"],
@@ -606,7 +606,7 @@ class SketchDrawingGUI:
         self.brand_title_lbl.pack(fill=tk.X)
         self.brand_sub_lbl = tk.Label(
             self.brand_text_frame,
-            text="Plotter",
+            text="Master",
             bg=p.sidebar_bg,
             fg=p.text_secondary,
             font=self.fonts["sidebar_sub"],

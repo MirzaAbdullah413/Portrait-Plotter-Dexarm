@@ -12,8 +12,9 @@ env/
 build/
 dist/
 
-# Logs & temporary artifacts
+# Logs & temporary / media artifacts
 *.log
+*.mp4
 timings_*.json
 z_test.gcode
 
